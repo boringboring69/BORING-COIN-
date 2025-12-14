@@ -1,0 +1,23 @@
+.roadmap {
+  margin-top: 40px;
+  text-align: left;
+}
+
+.roadmap h2 {
+  font-size: 20px;
+  margin-bottom: 10px;
+  letter-spacing: 1px;
+}
+
+.roadmap ul {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.roadmap li {
+  font-size: 14px;
+  color: #555;
+  padding: 6px 0;
+  border-bottom: 1px solid #ddd;
+}
